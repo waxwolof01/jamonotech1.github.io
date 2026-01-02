@@ -1,0 +1,201 @@
+/* RESET DE BASE */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+}
+
+/* ===================== */
+/* HEADER (rectangle du haut) */
+/* Couleur : #0A1F44 avec léger dégradé */
+/* ===================== */
+header {
+    background: linear-gradient(135deg, #0A1F44, #123A7A);
+    padding: 15px 20px;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+}
+
+/* ===================== */
+/* HERO (rectangle dessous) */
+/* Couleur : #64B5F6 sans dégradé */
+/* ===================== */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #64B5F6;
+    color: #0A1F44;
+}
+
+.hero h2 {
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 16px;
+}
+
+/* ===================== */
+/* PRODUITS */
+/* ===================== */
+.products {
+    padding: 40px 20px;
+}
+
+.products h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0A1F44;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+.product-card h3 {
+    margin-top: 15px;
+    color: #0A1F44;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===================== */
+/* BOUTON WHATSAPP */
+/* ===================== */
+.btn-whatsapp {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #25d366;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-whatsapp i {
+    margin-right: 8px;
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+footer {
+    background-color: #0A1F44;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+/* ===================== */
+/* WHATSAPP FLOTTANT */
+/* ===================== */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    z-index: 999;
+}
+/* ===================== */
+/* MENU NAVIGATION */
+/* ===================== */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-zone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+/* ===================== */
+/* TEXTE ANIMÉ GAUCHE → DROITE */
+/* ===================== */
+.slide-text {
+    white-space: nowrap;
+    overflow: hidden;
+    display: inline-block;
+    animation: slideLeftRight 8s linear infinite;
+}
+
+@keyframes slideLeftRight {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+/* ===================== */
+/* VERSION MOBILE */
+/* ===================== */
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .slide-text {
+        font-size: 20px;
+    }
+}
